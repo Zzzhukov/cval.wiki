@@ -29,15 +29,9 @@
 # Диаграмма деятельности
 ![image](https://user-images.githubusercontent.com/77586362/176007751-be72e689-e02e-4d80-ad06-50ea0caeb7c2.png)
 # Средства разработки
-* Intellij Idea 
-![image](https://user-images.githubusercontent.com/77586362/176008062-30a44ae0-d70c-49c8-b505-24519b7be343.png)
-* MySQL
 ![image](https://user-images.githubusercontent.com/77586362/176008106-654a2503-e121-4c73-ab86-defd3c00ad93.png)
-* Java
 ![image](https://user-images.githubusercontent.com/77586362/176008140-aa48044c-063e-4618-96c6-6fb01e0082c5.png)
-* MySQL Workbench
 ![image](https://user-images.githubusercontent.com/77586362/176008221-ab189625-d514-418a-8c92-cf3276344805.png)
-* Scene Builder
 ![image](https://user-images.githubusercontent.com/77586362/176008279-bf32eab6-24c2-4fd3-980d-a99f3dc499e5.png)
 # 
 
