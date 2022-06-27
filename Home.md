@@ -29,13 +29,22 @@
 # Диаграмма деятельности
 ![image](https://user-images.githubusercontent.com/77586362/176007751-be72e689-e02e-4d80-ad06-50ea0caeb7c2.png)
 # Средства разработки
-![image](https://user-images.githubusercontent.com/77586362/176008106-654a2503-e121-4c73-ab86-defd3c00ad93.png)
-![image](https://user-images.githubusercontent.com/77586362/176008140-aa48044c-063e-4618-96c6-6fb01e0082c5.png)
-![image](https://user-images.githubusercontent.com/77586362/176008221-ab189625-d514-418a-8c92-cf3276344805.png)
-![image](https://user-images.githubusercontent.com/77586362/176008279-bf32eab6-24c2-4fd3-980d-a99f3dc499e5.png)
-# 
-
-
+* ![image](https://user-images.githubusercontent.com/77586362/176008106-654a2503-e121-4c73-ab86-defd3c00ad93.png)
+* ![image](https://user-images.githubusercontent.com/77586362/176008140-aa48044c-063e-4618-96c6-6fb01e0082c5.png)
+* ![image](https://user-images.githubusercontent.com/77586362/176008221-ab189625-d514-418a-8c92-cf3276344805.png)
+* ![image](https://user-images.githubusercontent.com/77586362/176008279-bf32eab6-24c2-4fd3-980d-a99f3dc499e5.png)
+# Окно авторизации
+![LDihdJbmSt4y4K9JT3ykXOOUl1tpGJKx77Nj68J5OQwcKvkIt_TDCimy-JQshg3iGcf6dsNotQTGTQRxt8lDVAgt](https://user-images.githubusercontent.com/77586362/176008605-50fa1eb9-aa74-4215-b7d7-6cdad0e3a22a.jpg)
+# Окно регистрации 
+![OxD87cUEKhHbcTPed2A_QTZDH-h55sZhuFfFCtVaOUOOxU3Ba9M8egrxf6u9IMlNmNBkpqXiE4IEML9mXGFZFNur](https://user-images.githubusercontent.com/77586362/176008653-c94e11ae-1fe8-43e5-a317-9787ee875d3f.jpg)
+# Пользовательская форма
+* ![ru8P2K2RbBu_0FOjNatMus0JFdn8ePwxJT_yhUipI0F2JkxdcDDktSItqvy6ft4DvDhvWJShcys4ClNvzgmi1Mf7](https://user-images.githubusercontent.com/77586362/176008779-bc429a0a-92e3-4f33-9fbe-b78bdc2fb523.jpg)
+* Книга рецептов
+![6Si6D9rwwcn2ukVgUGTAPJXTVFgg_Ynb-l9VMP3RCp0QyLhZmfqK1pwkoGX_gKSFkqxo_Jc8UuejJMB5LKLEXWk2](https://user-images.githubusercontent.com/77586362/176009519-61b6a09f-ce15-42b2-9f8e-b5761c5f031e.jpg)
+# Форма администрирования
+* ![пвапва](https://user-images.githubusercontent.com/77586362/176009757-4852d138-886b-4c17-a09e-ff0d77e2834a.jpg)
+* ![кв](https://user-images.githubusercontent.com/77586362/176009787-bc2e2be8-0460-43d7-920e-e15f15c133f9.jpg)
+# Тест-кейс
 
 
 
