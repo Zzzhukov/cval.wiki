@@ -44,7 +44,13 @@
 # Форма администрирования
 * ![пвапва](https://user-images.githubusercontent.com/77586362/176009757-4852d138-886b-4c17-a09e-ff0d77e2834a.jpg)
 * ![кв](https://user-images.githubusercontent.com/77586362/176009787-bc2e2be8-0460-43d7-920e-e15f15c133f9.jpg)
-# Тест-кейс
-
-
+# Тест-кейс для главной формы
+![bmrwbArU-O4](https://user-images.githubusercontent.com/77586362/176207311-b5a9ee67-053c-4ed0-b7f0-b7a70ac5712e.jpg)
+![AFpX-o0M0Io](https://user-images.githubusercontent.com/77586362/176207739-b9b38a61-4ae0-491d-b98e-89410010b2c0.jpg)
+# Тест-кейс для пользовательской формы
+![e54xeacIIW4 (1)](https://user-images.githubusercontent.com/77586362/176208919-49fcc327-5ea6-4a30-9a7c-01e622235c07.jpg)
+![yJptg6ENOIc](https://user-images.githubusercontent.com/77586362/176208938-75045ace-6b09-4af4-9efe-273dc33dbc0b.jpg)
+# Тест-кейс для формы администратора
+![3AcI3ACpPXk](https://user-images.githubusercontent.com/77586362/176210740-1ec73292-d452-4dae-9f9c-e6245147ea33.jpg)
+![_A4RIiYlI1M](https://user-images.githubusercontent.com/77586362/176210761-173c049a-91b9-4608-848c-d708ffa22eae.jpg)
 
